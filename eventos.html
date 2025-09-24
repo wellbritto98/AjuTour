@@ -1,98 +1,143 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 
-<head>
+  <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="./assets/comidas.css" />
-  <title>Pontos Turisticos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/4188f6cdfe.js" crossorigin="anonymous"></script>
+  <title>Eventos de Sergipe</title>
 </head>
 
 <body>
   <header>
-    <div class="cabecalho">
-      <div class="logo">
-        <img src="assets/images/logo.png" alt="logo" width="150" height="150" />
+    <div class="bg-white shadow-lg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+          <div class="flex-shrink-0">
+            <img src="assets/images/logo.png" alt="logo" class="h-24 w-24">
+          </div>
+          <nav class="hidden md:flex space-x-8">
+            <a href="/index.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Início</a>
+            <a href="/index.html#atracoes-section" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Atrações</a>
+            <a href="/index.html#sobrenos" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Sobre nós</a>
+            <a href="/index.html#sectioncontato" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Contato</a>
+          </nav>
+          <div class="md:hidden">
+            <button onclick="toggleMenu()" class="text-gray-700 hover:text-blue-600 focus:outline-none focus:text-blue-600">
+              <span class="text-2xl">☰</span>
+            </button>
+          </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden">
+          <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gray-50">
+            <a href="/index.html" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Início</a>
+            <a href="/index.html#atracoes-section" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Atrações</a>
+            <a href="/index.html#sobrenos" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Sobre nós</a>
+            <a href="/index.html#sectioncontato" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Contato</a>
+          </div>
+        </div>
       </div>
-      <nav class="navbar">
-        <span class="menu-icon" onclick="toggleMenu()">☰</span>
-        <ul class="navbar-items">
-          <li class="nav-item" style="transition-delay: 0.2s; "><a href="/index.html"
-              style="text-decoration: none;">Início</a></li>
-          <li class="nav-item" style="transition-delay: 0.4s;"><a href="/index.html#atracoes-section"
-              style="text-decoration: none;">Atrações</a></li>
-          <li class="nav-item" style="transition-delay: 0.6s;"><a href="/index.html#sobrenos"
-              style="text-decoration: none;">Sobre nós</a></li>
-          <li class="nav-item" style="transition-delay: 0.8s;"><a class="contato" style="text-decoration: none;"
-              href="/index.html#sectioncontato">Contato</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
 
-  <main>
-    <div>
-      <h1>
-        Os Grandes Eventos de Sergipe</h1>
-      <p>Por: Fulano Bla bla bla, ultima edição 23/09/2023</p>
-    </div>
-
-    <div class="description">
-      <span class="indent">Sergipe, conhecido por sua rica cultura e tradições, é palco de diversos eventos que atraem
-        milhares de turistas todos os anos. A combinação da hospitalidade sergipana, música envolvente e culinária
-        deliciosa faz desses eventos momentos inesquecíveis para quem tem a oportunidade de vivenciá-los. Três
-        festividades, em particular, destacam-se no calendário cultural do estado:
-
-        Forró Caju:
-        Realizado tradicionalmente no mês de junho, o Forró Caju é considerado um dos maiores festivais de São João do
-        Brasil. O evento ocorre no centro de Aracaju e reúne grandes nomes do forró, do tradicional ao eletrônico. Além
-        das apresentações musicais, o Forró Caju oferece uma vasta programação cultural, que inclui apresentações de
-        quadrilhas juninas, barraquinhas com comidas típicas e um ambiente decorado que remete ao interior nordestino. O
-        festival celebra a cultura popular, promovendo a integração entre os sergipanos e os visitantes.
-
-        Pré-Caju:
-        O Pré-Caju é uma espécie de "aquecimento" para o Carnaval e ocorre, geralmente, na segunda quinzena de janeiro.
-        O evento é uma grande micareta que atrai foliões de várias partes do país. Durante três dias, os trios elétricos
-        percorrem a Avenida Beira Mar, levando alegria e muita música. Artistas renomados do axé, sertanejo, forró e
-        outros ritmos garantem a animação da festa. Além da música, o Pré-Caju é famoso pelos blocos temáticos e pelos
-        abadás coloridos que enchem as ruas de cor e energia.
-
-        Réveillon de Aracaju:
-        A virada do ano em Aracaju é celebrada em grande estilo. A Orla de Atalaia, um dos cartões-postais da cidade,
-        torna-se palco de uma festa grandiosa que reúne sergipanos e turistas. Com uma queima de fogos espetacular e
-        shows de artistas locais e nacionais, o Réveillon de Aracaju é uma experiência memorável. A atmosfera de
-        celebração, combinada com a brisa do mar e o cenário deslumbrante, faz da passagem de ano na capital sergipana
-        um momento de renovação e alegria.
-
-        Estes eventos, além de promoverem a cultura e as tradições sergipanas, impulsionam o turismo e a economia local.
-        Eles refletem a alma festiva do povo sergipano, que, com sua alegria contagiante, sabe como ninguém celebrar a
-        vida e as boas energias que cada festividade traz. Seja dançando forró, seguindo um trio elétrico ou celebrando
-        a chegada de um novo ano, em Sergipe, a festa nunca termina.
-      </span>
-    </div>
-
-    <div class="fotos">
-      <div>
-        <img src="./assets/images/Forrócaju.png" alt="forrocaju" />
+  <main class="min-h-screen bg-gradient-to-br from-purple-50 to-pink-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="text-center mb-16">
+        <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-4">Os Grandes Eventos de Sergipe</h1>
+        <p class="text-lg text-gray-600">Por: Fulano Bla bla bla, ultima edição 23/09/2023</p>
       </div>
 
-      <div>
-        <img src="./assets/images/precaju.png" alt="pre caju" />
+      <div class="max-w-4xl mx-auto mb-16">
+        <div class="bg-white rounded-2xl shadow-xl p-8">
+          <p class="text-lg text-gray-700 leading-relaxed">
+            <span class="font-bold text-purple-600">Sergipe</span>, conhecido por sua rica cultura e tradições, é palco de diversos eventos que atraem
+            milhares de turistas todos os anos. A combinação da hospitalidade sergipana, música envolvente e culinária
+            deliciosa faz desses eventos momentos inesquecíveis para quem tem a oportunidade de vivenciá-los. Três
+            festividades, em particular, destacam-se no calendário cultural do estado:
+          </p>
+          
+          <div class="mt-8 space-y-6">
+            <div class="border-l-4 border-purple-500 pl-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Forró Caju:</h3>
+              <p class="text-gray-700">
+                Realizado tradicionalmente no mês de junho, o Forró Caju é considerado um dos maiores festivais de São João do
+                Brasil. O evento ocorre no centro de Aracaju e reúne grandes nomes do forró, do tradicional ao eletrônico. Além
+                das apresentações musicais, o Forró Caju oferece uma vasta programação cultural, que inclui apresentações de
+                quadrilhas juninas, barraquinhas com comidas típicas e um ambiente decorado que remete ao interior nordestino.
+              </p>
+            </div>
+
+            <div class="border-l-4 border-pink-500 pl-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Pré-Caju:</h3>
+              <p class="text-gray-700">
+                O Pré-Caju é uma espécie de "aquecimento" para o Carnaval e ocorre, geralmente, na segunda quinzena de janeiro.
+                O evento é uma grande micareta que atrai foliões de várias partes do país. Durante três dias, os trios elétricos
+                percorrem a Avenida Beira Mar, levando alegria e muita música. Artistas renomados do axé, sertanejo, forró e
+                outros ritmos garantem a animação da festa.
+              </p>
+            </div>
+
+            <div class="border-l-4 border-blue-500 pl-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Réveillon de Aracaju:</h3>
+              <p class="text-gray-700">
+                A virada do ano em Aracaju é celebrada em grande estilo. A Orla de Atalaia, um dos cartões-postais da cidade,
+                torna-se palco de uma festa grandiosa que reúne sergipanos e turistas. Com uma queima de fogos espetacular e
+                shows de artistas locais e nacionais, o Réveillon de Aracaju é uma experiência memorável.
+              </p>
+            </div>
+          </div>
+
+          <p class="text-lg text-gray-700 leading-relaxed mt-8">
+            Estes eventos, além de promoverem a cultura e as tradições sergipanas, impulsionam o turismo e a economia local.
+            Eles refletem a alma festiva do povo sergipano, que, com sua alegria contagiante, sabe como ninguém celebrar a
+            vida e as boas energias que cada festividade traz.
+          </p>
+        </div>
       </div>
 
-      <div>
-        <img src="./assets/images/Reveillon.png" alt="reveillo" />
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+          <img src="./assets/images/Forrócaju.png" alt="forrocaju" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+            <div class="text-white p-6">
+              <h3 class="text-2xl font-bold">Forró Caju</h3>
+              <p class="text-sm">Maior festival de São João do Brasil</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+          <img src="./assets/images/precaju.png" alt="pre caju" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+            <div class="text-white p-6">
+              <h3 class="text-2xl font-bold">Pré-Caju</h3>
+              <p class="text-sm">Aquecimento para o Carnaval</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+          <img src="./assets/images/Reveillon.png" alt="reveillon" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+            <div class="text-white p-6">
+              <h3 class="text-2xl font-bold">Réveillon de Aracaju</h3>
+              <p class="text-sm">Celebração de ano novo na orla</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </main>
 
   <script>
     function toggleMenu() {
-      const navbarItems = document.querySelector(".navbar-items");
-      if (navbarItems.classList.contains("active")) {
-        navbarItems.classList.remove("active");
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
       } else {
-        navbarItems.classList.add("active");
+        mobileMenu.classList.add('hidden');
       }
     }
   </script>

@@ -5,186 +5,205 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aju Tour</title>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="stylesheet" href="assets/about.css">
     <link rel="icon" type="image/png" sizes="32x32" href="/AjuTour/assets/images/favicon-32x32.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://kit.fontawesome.com/4188f6cdfe.js" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <div class="cabecalho">
-        <div class="logo">
-            <img src="/AjuTour/assets/images/logo.png" alt="logo" width="150" height="150">
+    <div class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex-shrink-0">
+                    <img src="/AjuTour/assets/images/logo.png" alt="logo" class="h-24 w-24">
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="/index.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Início</a>
+                    <a href="#atracoes-section" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Atrações</a>
+                    <a href="#sobrenos" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Sobre nós</a>
+                    <a href="#sectioncontato" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors">Contato</a>
+                </nav>
+                <div class="md:hidden">
+                    <button onclick="toggleMenu()" class="text-gray-700 hover:text-blue-600 focus:outline-none focus:text-blue-600">
+                        <span class="text-2xl">☰</span>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gray-50">
+                    <a href="/index.html" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Início</a>
+                    <a href="#atracoes-section" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Atrações</a>
+                    <a href="#sobrenos" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Sobre nós</a>
+                    <a href="#sectioncontato" class="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium">Contato</a>
+                </div>
+            </div>
         </div>
-        <nav class="navbar">
-            <span class="menu-icon" onclick="toggleMenu()">☰</span>
-
-            <ul class="navbar-items" onscroll="toggleMenuOffOnScroll()">
-
-                <li class="nav-item" style="transition-delay: 0.2s; "><a href="/index.html"
-                        style="text-decoration: none;">Início</a></li>
-                <li class="nav-item" style="transition-delay: 0.4s;"><a href="#atracoes-section"
-                        style="text-decoration: none;">Atrações</a></li>
-                <li class="nav-item" style="transition-delay: 0.6s;"><a href="#sobrenos"
-                        style="text-decoration: none;">Sobre nós</a></li>
-                <li class="nav-item" style="transition-delay: 0.8s;"><a class="contato" style="text-decoration: none;"
-                        href="#sectioncontato">Contato</a></li>
-            </ul>
-        </nav>
     </div>
 
-    <main class="container">
-        <header>
-            <style>
-                .main-content {
-                    display: grid;
-                    grid-template-columns: 1fr 1fr;
-                    grid-template-rows: 1fr;
-                    grid-template-areas: "principal foto";
-                    align-items: center;
-                    justify-items: center;
-                }
-            </style>
-            <div class="main-content mt-5">
-                <h1 class="principal">
-                    Eleve a sua
-                    experiência
-                    turística
-                    com a AjuTour
-                    <br>
-                    <a href="/AjuTour/formulario.html"><button class="botão">Navegue</button></a>
-
-                </h1>
-                <img class="foto" src="/AjuTour/assets/images/foto.png" alt="foto" width="150%">
+    <main class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+        <header class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="text-center lg:text-left">
+                        <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-8 leading-tight">
+                            Eleve a sua<br>
+                            experiência<br>
+                            turística<br>
+                            com a AjuTour
+                        </h1>
+                        <a href="/AjuTour/formulario.html">
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg text-lg transition-colors shadow-lg hover:shadow-xl">
+                                Navegue
+                            </button>
+                        </a>
+                    </div>
+                    <div class="flex justify-center lg:justify-end">
+                        <img src="/AjuTour/assets/images/foto.png" alt="foto" class="max-w-full h-auto rounded-lg shadow-2xl">
+                    </div>
+                </div>
             </div>
         </header>
-
-
-
     </main>
 
-    <section style="padding-top: 350px;">
-        <div class="container  d-flex justify-content-center mb-5">
-            <div class="atracoes">
-                <h2 class="d-flex justify-content-center mb-5 principal" id="atracoes-section">Atrações</h2>
-                <div id="carouselExampleCaptions" class="carousel slide w-100">
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
-                            class="active" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4" id="atracoes-section">Atrações</h2>
+            </div>
+            
+            <!-- Carousel -->
+            <div class="relative max-w-4xl mx-auto">
+                <div id="carousel" class="relative overflow-hidden rounded-2xl shadow-2xl">
+                    <div class="carousel-inner flex transition-transform duration-500 ease-in-out">
+                        <div class="carousel-item active w-full">
+                            <a href="">
+                                <div class="relative">
+                                    <img src="/AjuTour/assets/images/croa.jpeg" class="w-full h-96 object-cover" alt="CROA DO GORÉ">
+                                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end">
+                                        <div class="text-white p-8">
+                                            <h5 class="text-2xl font-bold mb-2">Pontos turísticos</h5>
+                                            <p class="text-lg">Conheça os destinos mais requisitados do estado.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="carousel-item w-full">
+                            <a href="comidas.html">
+                                <div class="relative">
+                                    <img src="/AjuTour/assets/images/preparo_do_caranguejo_02.jpg" class="w-full h-96 object-cover" alt="Comidas">
+                                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end">
+                                        <div class="text-white p-8">
+                                            <h5 class="text-2xl font-bold mb-2">Comidas</h5>
+                                            <p class="text-lg">Aprenda mais sobre as delícias sergipanas</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="carousel-item w-full">
+                            <a href="eventos.html">
+                                <div class="relative">
+                                    <img src="/AjuTour/assets/images/quadrilha.jpg" class="w-full h-96 object-cover" alt="Eventos">
+                                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end">
+                                        <div class="text-white p-8">
+                                            <h5 class="text-2xl font-bold mb-2">Eventos</h5>
+                                            <p class="text-lg">Eventos de arrepiar. Que é animação de cabo a rabo</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
                     </div>
-                    <div class="carousel-inner">
-                        <a href="">
-                            <div class="carousel-item active">
-                                <img src="/AjuTour/assets/images/croa.jpeg" class="d-block w-100" alt="CROA DO GORÉ">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5>Pontos turisticos</h5>
-                                    <p>Conheça os destinos mais requisitados do estado.</p>
-                                </div>
-                            </div>
-                        </a>
-                        <a href="comidas.html">
-                            <div class="carousel-item">
-                                <img src="/AjuTour/assets/images/preparo_do_caranguejo_02.jpg" class="d-block w-100" alt="...">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5>Comidas</h5>
-                                    <p>Aprenda mais sobre as delicias sergipanas</p>
-                                </div>
-                            </div>
-                        </a>
-                        <a href="eventos.html">
-                            <div class="carousel-item">
-                                <img src="/AjuTour/assets/images/quadrilha.jpg" class="d-block w-100" alt="...">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5>Eventos</h5>
-                                    <p>Eventos de arrepiar. Que é animação de cabo a rabo</p>
-                                </div>
-                            </div>
-                        </a>
-
-                    </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
+                    
+                    <!-- Navigation buttons -->
+                    <button id="prevBtn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 text-gray-800 p-3 rounded-full transition-all">
+                        <i class="fas fa-chevron-left"></i>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
+                    <button id="nextBtn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 text-gray-800 p-3 rounded-full transition-all">
+                        <i class="fas fa-chevron-right"></i>
                     </button>
+                </div>
+                
+                <!-- Indicators -->
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="carousel-indicator active w-3 h-3 rounded-full bg-blue-600" data-slide="0"></button>
+                    <button class="carousel-indicator w-3 h-3 rounded-full bg-gray-300" data-slide="1"></button>
+                    <button class="carousel-indicator w-3 h-3 rounded-full bg-gray-300" data-slide="2"></button>
                 </div>
             </div>
         </div>
 
-        <h1 class="texto_fonte">Principais Áreas De Lazer Em Aracaju</h1>
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Principais Áreas De Lazer Em Aracaju</h1>
+        </div>
 
-        <div class="galeria ">
-
-            <div class="imagem_animacao"><a
-                    href="https://www.tripadvisor.com.br/Attraction_Review-g303638-d6510369-Reviews-Feira_Do_Turista-Aracaju_State_of_Sergipe.html"
-                    target="_blank" rel="external"><img src="/AjuTour/assets/images/feira-do-turista.jpg" alt="feira do turista"
-                        width="300" height="200"></a>
-                <div class="imagem_texto">
-                    <a href="https://www.tripadvisor.com.br/Attraction_Review-g303638-d6510369-Reviews-Feira_Do_Turista-Aracaju_State_of_Sergipe.html"
-                        target="_blank" rel="external">Feira Do Turista</a>
-                </div>
-            </div>
-
-            <div class="imagem_animacao"> <a href="https://www.tamar.org.br/centros_visitantes.php?cod=10"
-                    target="_blank" rel="external"><img src="/AjuTour/assets/images/OCEANARIO ARACAJU.jpeg" alt="oceanario aju"
-                        width="300" height="200"></a>
-                <div class="imagem_texto">
-                    <a href="https://www.tamar.org.br/centros_visitantes.php?cod=10" target="_blank"
-                        rel="external">Projeto Tamar</a>
-                </div>
-            </div>
-
-            <div class="imagem_animacao"> <a href="https://www.blogmeudestino.com/orla-de-atalaia-aracaju-se/"
-                    target="_blank" rel="external"><img src="/AjuTour/assets/images/ORLA DA ATALAIA.jpeg" alt="orla" width="300"
-                        height="200"></a>
-                <div class="imagem_texto">
-                    <a href="https://www.blogmeudestino.com/orla-de-atalaia-aracaju-se/" target="_blank"
-                        rel="external">Orla De Aracaju</a>
-                </div>
-            </div>
-
-            <div class="imagem_animacao">
-                <a href="https://www.encontraaracaju.com.br/sobre/parque-dos-cajueiros-aracaju/" target="_blank"
-                    rel="external" target="_blank" rel="external"><img src="/AjuTour/assets/images/PARQUE DO CAJU.jpg"
-                        alt="caju parque" width="300" height="200">
-                    <div class="imagem_texto">
-                        <a href="https://www.encontraaracaju.com.br/sobre/parque-dos-cajueiros-aracaju/" target="_blank"
-                            rel="external" target="_blank" rel="external">Parque Do Cajuiero</a>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                <a href="https://www.tripadvisor.com.br/Attraction_Review-g303638-d6510369-Reviews-Feira_Do_Turista-Aracaju_State_of_Sergipe.html"
+                    target="_blank" rel="external">
+                    <img src="/AjuTour/assets/images/feira-do-turista.jpg" alt="feira do turista" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="text-white p-6">
+                            <h3 class="text-xl font-bold">Feira Do Turista</h3>
+                        </div>
                     </div>
                 </a>
             </div>
 
-            <div class="imagem_animacao">
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                <a href="https://www.tamar.org.br/centros_visitantes.php?cod=10" target="_blank" rel="external">
+                    <img src="/AjuTour/assets/images/OCEANARIO ARACAJU.jpeg" alt="oceanario aju" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="text-white p-6">
+                            <h3 class="text-xl font-bold">Projeto Tamar</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                <a href="https://www.blogmeudestino.com/orla-de-atalaia-aracaju-se/" target="_blank" rel="external">
+                    <img src="/AjuTour/assets/images/ORLA DA ATALAIA.jpeg" alt="orla" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="text-white p-6">
+                            <h3 class="text-xl font-bold">Orla De Aracaju</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                <a href="https://www.encontraaracaju.com.br/sobre/parque-dos-cajueiros-aracaju/" target="_blank" rel="external">
+                    <img src="/AjuTour/assets/images/PARQUE DO CAJU.jpg" alt="caju parque" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="text-white p-6">
+                            <h3 class="text-xl font-bold">Parque Do Cajuiero</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
                 <a href="https://www.tripadvisor.com.br/Attraction_Review-g303638-d2333777-Reviews-Passarela_do_Caranguejo-Aracaju_State_of_Sergipe.html"
                     target="_blank" rel="external">
-                    <img src="/AjuTour/assets/images/PASSARELA DO CARANGUEIJO.jpeg" alt="passarela do carangueijo" width="300"
-                        height="200"></a>
-                <div class="imagem_texto">
-                    <a href="https://www.tripadvisor.com.br/Attraction_Review-g303638-d2333777-Reviews-Passarela_do_Caranguejo-Aracaju_State_of_Sergipe.html"
-                        target="_blank" rel="external">Passarela Do Carangueijo</a>
-                </div>
+                    <img src="/AjuTour/assets/images/PASSARELA DO CARANGUEIJO.jpeg" alt="passarela do carangueijo" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="text-white p-6">
+                            <h3 class="text-xl font-bold">Passarela Do Carangueijo</h3>
+                        </div>
+                    </div>
+                </a>
             </div>
 
-            <div class="imagem_animacao"> <a href="https://www.museudagentesergipana.com.br/wps/portal/inicio/"
-                    target="_blank" rel="external"><img src="/AjuTour/assets/images/OIP.jpeg" alt="oip" width="300"
-                        height="200">
-                    <div class="imagem_texto">
-                        <a href="https://www.museudagentesergipana.com.br/wps/portal/inicio/" target="_blank"
-                            rel="external">Museu Da Gente Sergipana</a>
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                <a href="https://www.museudagentesergipana.com.br/wps/portal/inicio/" target="_blank" rel="external">
+                    <img src="/AjuTour/assets/images/OIP.jpeg" alt="museu da gente sergipana" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="text-white p-6">
+                            <h3 class="text-xl font-bold">Museu Da Gente Sergipana</h3>
+                        </div>
                     </div>
                 </a>
             </div>
@@ -192,95 +211,161 @@
     </section>
 
 
-    <section class="section-contato">
-        <h1 class="principal d-flex justify-content-center mb-5" id="sobrenos">Contato</h1>
-
-
-        <div class="container">
-
-            <div class="map">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.2766914259546!2d-37.06653822402882!3d-10.94245938921656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71ab3c232417e93%3A0x33d3b66d382365ff!2sAv.%20Marieta%20Leite%20-%20Grageru%2C%20Aracaju%20-%20SE%2C%2049027-190!5e0!3m2!1spt-BR!2sbr!4v1696593448719!5m2!1spt-BR!2sbr"
-                    width="600" height="400" style="border:0; " allowfullscreen="" loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4" id="sectioncontato">Contato</h1>
             </div>
 
-            <div class="info">
-                <h2><strong>Escritório</strong></h2>
-                <p class="endereco">
-                    Rua Qualquer, 123 <br>
-                    Qualquer Cidade,<br>
-                    Estado, País<br>
-                    (12) 34567-7890<br>
-                </p>
-            </div>
-            <div class="social">
-                <h2><strong>Mídias sociais</strong></h2>
-                <p class="redes">
-                    <a href="http://facebook.com" target="_blank" rel="noopener noreferrer"><i
-                            class="fa-brands fa-facebook-f"></i>Nosso Facebook</a><br>
-                    <a href="http://instagram.com" target="_blank" rel="noopener noreferrer"><i
-                            class="fa-brands fa-instagram"></i>Nosso Instagram</a><br>
-                    <a href="http://twitter.com" target="_blank" rel="noopener noreferrer"><i
-                            class="fa-brands fa-x-twitter"></i>Nosso X/Twitter</a>
-                </p>
-            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Map -->
+                <div class="lg:col-span-2">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.2766914259546!2d-37.06653822402882!3d-10.94245938921656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71ab3c232417e93%3A0x33d3b66d382365ff!2sAv.%20Marieta%20Leite%20-%20Grageru%2C%20Aracaju%20-%20SE%2C%2049027-190!5e0!3m2!1spt-BR!2sbr!4v1696593448719!5m2!1spt-BR!2sbr"
+                            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
 
-            <div class="circulo">
-                <img src="assets/images/croa.jpeg" width="100px" style="border-radius: 50%;" alt="">
-            </div>
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Escritório</h2>
+                        <p class="text-gray-700 leading-relaxed">
+                            Rua Qualquer, 123<br>
+                            Qualquer Cidade,<br>
+                            Estado, País<br>
+                            <span class="font-semibold">(12) 34567-7890</span>
+                        </p>
+                    </div>
 
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Mídias sociais</h2>
+                        <div class="space-y-4">
+                            <a href="http://facebook.com" target="_blank" rel="noopener noreferrer" 
+                               class="flex items-center text-blue-600 hover:text-blue-800 transition-colors">
+                                <i class="fa-brands fa-facebook-f mr-3 text-xl"></i>
+                                <span>Nosso Facebook</span>
+                            </a>
+                            <a href="http://instagram.com" target="_blank" rel="noopener noreferrer"
+                               class="flex items-center text-pink-600 hover:text-pink-800 transition-colors">
+                                <i class="fa-brands fa-instagram mr-3 text-xl"></i>
+                                <span>Nosso Instagram</span>
+                            </a>
+                            <a href="http://twitter.com" target="_blank" rel="noopener noreferrer"
+                               class="flex items-center text-gray-600 hover:text-gray-800 transition-colors">
+                                <i class="fa-brands fa-x-twitter mr-3 text-xl"></i>
+                                <span>Nosso X/Twitter</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center">
+                        <img src="assets/images/croa.jpeg" class="w-24 h-24 rounded-full shadow-lg" alt="Aju Tour">
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section style="padding-top: 400px;">
-        <h1 class="principal d-flex justify-content-center mb-5" id="sobrenos">Sobre nós</h1>
-        <p class="paragrafo"><b>Fundada no coração do vibrante estado de Sergipe, a Aju Tour se orgulha de ser uma das
-                principais empresas de turismo da região. Nosso nome é uma homenagem carinhosa à capital, Aracaju, e
-                reflete nossa paixão e compromisso com tudo que Sergipe tem a oferecer.
-                Nossa jornada começou com uma visão simples: revelar as belezas escondidas e as experiências únicas que
-                Sergipe, muitas vezes chamado de "pequeno grande estado", tem a oferecer. Desde as serenas margens do
-                Rio São Francisco até os animados festivais locais, nossa missão sempre foi proporcionar uma experiência
-                turística autêntica e memorável.
-                A equipe da Aju Tour é composta por profissionais dedicados, com vasta experiência e conhecimento sobre
-                a região. Somos todos sergipanos apaixonados por nossa terra e cultura. E é essa paixão que nos move a
-                selecionar as melhores experiências para nossos clientes, seja através de passeios tradicionais ou
-                experiências personalizadas.
-                Ao longo dos anos, estabelecemos parcerias com os melhores hotéis, restaurantes e guias locais para
-                garantir que nossos clientes recebam o melhor de Sergipe em todos os aspectos de sua viagem. Valorizamos
-                a sustentabilidade, buscando sempre práticas que promovam o turismo responsável e o bem-estar das
-                comunidades locais.
-                Para a Aju Tour, o turismo vai além de simplesmente visitar um local. Trata-se de vivenciar a cultura, a
-                gastronomia, a música e, acima de tudo, o calor humano sergipano. Convidamos você a se juntar a nós
-                nesta jornada de descobertas e a se encantar com as maravilhas de Sergipe.
-                Seja bem-vindo à experiência Aju Tour. Seu passeio, à maneira sergipana!
-            </b></p>
-
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4" id="sobrenos">Sobre nós</h1>
+            </div>
+            <div class="prose prose-lg max-w-none">
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    Fundada no coração do vibrante estado de Sergipe, a Aju Tour se orgulha de ser uma das
+                    principais empresas de turismo da região. Nosso nome é uma homenagem carinhosa à capital, Aracaju, e
+                    reflete nossa paixão e compromisso com tudo que Sergipe tem a oferecer.
+                </p>
+                <p class="text-gray-700 leading-relaxed text-lg mt-6">
+                    Nossa jornada começou com uma visão simples: revelar as belezas escondidas e as experiências únicas que
+                    Sergipe, muitas vezes chamado de "pequeno grande estado", tem a oferecer. Desde as serenas margens do
+                    Rio São Francisco até os animados festivais locais, nossa missão sempre foi proporcionar uma experiência
+                    turística autêntica e memorável.
+                </p>
+                <p class="text-gray-700 leading-relaxed text-lg mt-6">
+                    A equipe da Aju Tour é composta por profissionais dedicados, com vasta experiência e conhecimento sobre
+                    a região. Somos todos sergipanos apaixonados por nossa terra e cultura. E é essa paixão que nos move a
+                    selecionar as melhores experiências para nossos clientes, seja através de passeios tradicionais ou
+                    experiências personalizadas.
+                </p>
+                <p class="text-gray-700 leading-relaxed text-lg mt-6">
+                    Ao longo dos anos, estabelecemos parcerias com os melhores hotéis, restaurantes e guias locais para
+                    garantir que nossos clientes recebam o melhor de Sergipe em todos os aspectos de sua viagem. Valorizamos
+                    a sustentabilidade, buscando sempre práticas que promovam o turismo responsável e o bem-estar das
+                    comunidades locais.
+                </p>
+                <p class="text-gray-700 leading-relaxed text-lg mt-6">
+                    Para a Aju Tour, o turismo vai além de simplesmente visitar um local. Trata-se de vivenciar a cultura, a
+                    gastronomia, a música e, acima de tudo, o calor humano sergipano. Convidamos você a se juntar a nós
+                    nesta jornada de descobertas e a se encantar com as maravilhas de Sergipe.
+                </p>
+                <p class="text-gray-700 leading-relaxed text-lg mt-6 font-semibold">
+                    Seja bem-vindo à experiência Aju Tour. Seu passeio, à maneira sergipana!
+                </p>
+            </div>
+        </div>
     </section>
 
-    <footer class="d-flex justify-content-center" style="padding-top: 400px; font-family: TT Norms; font-weight: bold;">
-        Todos os direitos reservados</footer>
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-lg font-semibold">Todos os direitos reservados</p>
+        </div>
+    </footer>
 
     <script>
         function toggleMenu() {
-            const navbarItems = document.querySelector('.navbar-items');
-            if (navbarItems.classList.contains('active')) {
-                navbarItems.classList.remove('active');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
             } else {
-                navbarItems.classList.add('active');
+                mobileMenu.classList.add('hidden');
             }
         }
 
-        function toggleMenuOffOnScroll() {
-            const navbarItems = document.querySelector('.navbar-items');
-            navbarItems.classList.remove('active');
+        // Carousel functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-item');
+        const indicators = document.querySelectorAll('.carousel-indicator');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            indicators.forEach((indicator, i) => {
+                indicator.classList.toggle('active', i === index);
+                indicator.classList.toggle('bg-blue-600', i === index);
+                indicator.classList.toggle('bg-gray-300', i !== index);
+            });
         }
 
-        window.addEventListener('scroll', function () {
-            toggleMenuOffOnScroll();
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        // Event listeners
+        document.getElementById('nextBtn').addEventListener('click', nextSlide);
+        document.getElementById('prevBtn').addEventListener('click', prevSlide);
+        
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentSlide = index;
+                showSlide(currentSlide);
+            });
         });
 
-
+        // Auto-play carousel
+        setInterval(nextSlide, 5000);
     </script>
 </body>
 
